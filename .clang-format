@@ -1,0 +1,8 @@
+BasedOnStyle: LLVM
+IndentWidth: 2
+BreakBeforeBraces: Linux
+SpaceAfterCStyleCast: false
+AlignTrailingComments: true
+AlignConsecutiveMacros: Consecutive
+AlignConsecutiveAssignments: Consecutive
+IndentCaseLabels: true
